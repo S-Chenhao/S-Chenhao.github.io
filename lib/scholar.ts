@@ -1,7 +1,7 @@
 type ScholarPublication = {
   scholarId?: string;
   title: string;
-  citations: number;
+  citations: number | null;
 };
 
 type ScholarSnapshot = {

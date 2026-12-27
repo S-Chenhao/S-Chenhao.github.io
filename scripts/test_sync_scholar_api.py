@@ -44,6 +44,18 @@ class ParseTests(unittest.TestCase):
         self.assertTrue(result["updatedAt"].endswith("Z"))
         self.assertNotIn("search_metadata", result)
 
+    def test_one_unavailable_count_does_not_block_other_papers_or_become_zero(self):
+        payload = response([article(1, 3), article(2), article(3)])
+        for missing in ({}, {"value": None}, {"value": ""}):
+            payload["articles"][1]["cited_by"] = missing
+            snapshot = collect_profile(AUTHOR, fetch=lambda start: payload)
+            self.assertEqual([p["citations"] for p in snapshot["publications"]], [3, None, 0])
+
+    def test_invalid_per_paper_counts_still_fail(self):
+        for invalid in (-1, True, "unknown"):
+            with self.subTest(value=invalid), self.assertRaises(SyncError):
+                parse_page(response([article(1, 3), article(2, invalid)]), AUTHOR, 0)
+
     def test_wrong_author_engine_or_page_is_rejected(self):
         for key, value in [("author_id", "other"), ("engine", "google"), ("start", 100)]:
             payload = response()

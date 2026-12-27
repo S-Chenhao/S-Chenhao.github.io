@@ -114,9 +114,12 @@ def parse_page(payload, scholar_id: str, start: int) -> tuple[tuple[int, int], l
             raise SyncError("SerpApi article identifier is missing or belongs to another author")
         if not isinstance(title, str) or not title.strip():
             raise SyncError("SerpApi article title is missing")
+        # SerpApi may leave individual counts blank, especially for new papers.
+        # Preserve an unavailable count separately from a confirmed zero.
+        value = object_value(article.get("cited_by"), "article citations").get("value")
         paper = {
             "scholarId": citation_id, "title": " ".join(title.split()),
-            "citations": count(object_value(article.get("cited_by"), "article citations").get("value"), "article citations"),
+            "citations": None if value in (None, "") else count(value, "article citations"),
             "url": "https://scholar.google.com/citations?" + urlencode({
                 "view_op": "view_citation", "hl": "en", "user": scholar_id,
                 "citation_for_view": citation_id,
@@ -146,6 +149,8 @@ def parse_page(payload, scholar_id: str, start: int) -> tuple[tuple[int, int], l
             raise SyncError("SerpApi pagination does not match the received articles")
     if not papers and (start or metrics["citations"] or metrics["h_index"]):
         raise SyncError("SerpApi returned an inconsistent empty article list")
+    if not start and metrics["citations"] and not any(p["citations"] is not None for p in papers):
+        raise SyncError("SerpApi omitted all article citation counts on the first page")
     return (metrics["citations"], metrics["h_index"]), papers, has_more
 
 
