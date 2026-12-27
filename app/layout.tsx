@@ -1,7 +1,10 @@
+import '@fontsource-variable/inter';
+import '@fontsource-variable/newsreader';
 import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
+  icons: { icon: '/wave.svg' },
   metadataBase: new URL('https://s-chenhao.github.io'),
   title: 'Chenhao Si 司辰昊 — Scientific Machine Learning',
   description:

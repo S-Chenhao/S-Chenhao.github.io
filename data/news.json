@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-12",
+    "url": "https://arxiv.org/abs/2610.05337",
+    "en": ["Our paper ", "GRNO", " was accepted at ICLR 2027. It uses the governing PDE to select where to sample features."],
+    "zh": ["我们的论文 ", "GRNO", " 被 ICLR 2027 录用。GRNO 根据控制方程决定神经算子在哪些位置采样。"]
+  },
+  {
+    "date": "2026-12",
+    "url": "https://doi.org/10.21203/rs.3.rs-11978064/v1",
+    "en": ["Our ", "Research Square preprint", " reconstructs missing fluorescence signals in wounded Arabidopsis leaves."],
+    "zh": ["我们在 Research Square 发布了", "新预印本", "，介绍如何重建拟南芥叶片受损后因成像中断而缺失的荧光信号。"]
+  },
+  {
+    "date": "2026-10",
+    "url": "https://arxiv.org/abs/2610.33722",
+    "en": ["", "SLD", " is on arXiv. We reconstruct 100 high-resolution frames of a PDE solution from 25 coarse snapshots."],
+    "zh": ["", "SLD", " 已上线 arXiv。我们用 25 帧低分辨率观测，重建出 100 帧高分辨率的数值解。"]
+  },
+  {
+    "date": "2026-09",
+    "url": "https://arxiv.org/abs/2609.29403",
+    "en": ["We posted ", "RD-JEPA", " on arXiv. It transfers across reaction–diffusion systems with just a few trajectories."],
+    "zh": ["", "RD-JEPA", " 已上线 arXiv。只需少量轨迹，就能将模型学到的动力学知识迁移到新的反应扩散系统。"]
+  }
+]

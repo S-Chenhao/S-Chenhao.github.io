@@ -1,59 +1,87 @@
 {
   "schemaVersion": 1,
   "scholarId": "Vqf7dwEAAAAJ",
-  "source": "serpapi",
-  "updatedAt": "2026-09-30T05:45:03Z",
-  "totalCitations": 61,
-  "hIndex": 3,
+  "updatedAt": "2026-12-27T08:33:27Z",
+  "totalCitations": 94,
+  "hIndex": 4,
   "publications": [
     {
       "scholarId": "Vqf7dwEAAAAJ:u5HHmVD_uO8C",
       "title": "Initialization-enhanced physics-informed neural network with domain decomposition (IDPINN)",
-      "citations": 31,
+      "citations": 38,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Vqf7dwEAAAAJ&citation_for_view=Vqf7dwEAAAAJ%3Au5HHmVD_uO8C",
       "year": 2025
     },
     {
-      "scholarId": "Vqf7dwEAAAAJ:2osOgNQ5qMEC",
-      "title": "Convolution-weighting method for the physics-informed neural network: A primal-dual optimization perspective",
-      "citations": 12,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Vqf7dwEAAAAJ&citation_for_view=Vqf7dwEAAAAJ%3A2osOgNQ5qMEC",
-      "year": 2026
-    },
-    {
       "scholarId": "Vqf7dwEAAAAJ:d1gkVwhDpl0C",
       "title": "Complex physics-informed neural network",
-      "citations": 12,
+      "citations": 21,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Vqf7dwEAAAAJ&citation_for_view=Vqf7dwEAAAAJ%3Ad1gkVwhDpl0C",
       "year": 2026
     },
     {
-      "scholarId": "Vqf7dwEAAAAJ:qjMakFHDy7sC",
-      "title": "APOD: Adaptive PDE-observation diffusion for physics-constrained sampling",
-      "citations": 3,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Vqf7dwEAAAAJ&citation_for_view=Vqf7dwEAAAAJ%3AqjMakFHDy7sC",
-      "year": 2025
-    },
-    {
-      "scholarId": "Vqf7dwEAAAAJ:Y0pCki6q_DkC",
-      "title": "From Non-Convex Self-Concordant Regularization to Scalable Quasi-Newton Training of PINNs",
-      "citations": 1,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Vqf7dwEAAAAJ&citation_for_view=Vqf7dwEAAAAJ%3AY0pCki6q_DkC",
+      "scholarId": "Vqf7dwEAAAAJ:2osOgNQ5qMEC",
+      "title": "Convolution-weighting method for the physics-informed neural network: A primal-dual optimization perspective",
+      "citations": 18,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Vqf7dwEAAAAJ&citation_for_view=Vqf7dwEAAAAJ%3A2osOgNQ5qMEC",
       "year": 2026
     },
     {
       "scholarId": "Vqf7dwEAAAAJ:Tyk-4Ss8FVUC",
       "title": "Lightweight Geometric Adaptation for Training Physics-Informed Neural Networks",
-      "citations": 1,
+      "citations": 7,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Vqf7dwEAAAAJ&citation_for_view=Vqf7dwEAAAAJ%3ATyk-4Ss8FVUC",
+      "year": 2026
+    },
+    {
+      "scholarId": "Vqf7dwEAAAAJ:qjMakFHDy7sC",
+      "title": "APOD: Adaptive PDE-observation diffusion for physics-constrained sampling",
+      "citations": 4,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Vqf7dwEAAAAJ&citation_for_view=Vqf7dwEAAAAJ%3AqjMakFHDy7sC",
+      "year": 2025
+    },
+    {
+      "scholarId": "Vqf7dwEAAAAJ:Y0pCki6q_DkC",
+      "title": "From non-convex self-concordant regularization to scalable quasi-Newton training of PINNs",
+      "citations": 3,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Vqf7dwEAAAAJ&citation_for_view=Vqf7dwEAAAAJ%3AY0pCki6q_DkC",
       "year": 2026
     },
     {
       "scholarId": "Vqf7dwEAAAAJ:IjCSPb-OGe4C",
       "title": "AutoBalance: an automatic balancing framework for training physics-informed neural networks",
-      "citations": 1,
+      "citations": 2,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Vqf7dwEAAAAJ&citation_for_view=Vqf7dwEAAAAJ%3AIjCSPb-OGe4C",
       "year": 2025
+    },
+    {
+      "scholarId": "Vqf7dwEAAAAJ:W7OEmFMy1HYC",
+      "title": "RD-JEPA: Predictive latent pretraining for few-trajectory transfer across reaction--diffusion equations",
+      "citations": 1,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Vqf7dwEAAAAJ&citation_for_view=Vqf7dwEAAAAJ%3AW7OEmFMy1HYC",
+      "year": 2026
+    },
+    {
+      "scholarId": "Vqf7dwEAAAAJ:ufrVoPGSRksC",
+      "title": "Physics-informed reconstruction of glutamate reporter signals across imaging gaps in wounded Arabidopsis leaves",
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Vqf7dwEAAAAJ&citation_for_view=Vqf7dwEAAAAJ%3AufrVoPGSRksC",
+      "year": 2026
+    },
+    {
+      "scholarId": "Vqf7dwEAAAAJ:eQOLeE2rZwMC",
+      "title": "Latent dynamics for reconstructing fine-scale PDE trajectories from coarse observations",
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Vqf7dwEAAAAJ&citation_for_view=Vqf7dwEAAAAJ%3AeQOLeE2rZwMC",
+      "year": 2026
+    },
+    {
+      "scholarId": "Vqf7dwEAAAAJ:YsMSGLbcyi4C",
+      "title": "Green-Routed Neural Operators: Physics Determines Where the Network Reads",
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Vqf7dwEAAAAJ&citation_for_view=Vqf7dwEAAAAJ%3AYsMSGLbcyi4C",
+      "year": 2026
     }
-  ]
+  ],
+  "source": "google-scholar"
 }

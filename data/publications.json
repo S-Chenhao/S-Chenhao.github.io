@@ -1,14 +1,66 @@
 [
   {
+    "year": "2027",
+    "type": "CONFERENCE",
+    "title": "Green-Routed Neural Operators: Physics Determines Where the Network Reads",
+    "titleZh": "Green-Routed Neural Operators：物理规律决定网络从何处读取信息",
+    "authors": "Chenhao Si, Ming Yan",
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2610.05337",
+    "code": "https://github.com/S-Chenhao/GRNO",
+    "scholarId": "Vqf7dwEAAAAJ:YsMSGLbcyi4C",
+    "citations": 0,
+    "citationAsOf": "2026-12"
+  },
+  {
+    "year": "2026",
+    "type": "PREPRINT",
+    "title": "Physics-informed reconstruction of glutamate reporter signals across imaging gaps in wounded Arabidopsis leaves",
+    "titleZh": "利用物理约束重建受损拟南芥叶片在成像中断期间的谷氨酸荧光信号",
+    "authors": "Zishan Qian, Chenhao Si, Shing-Tung Yau, Ming Yan, Rongling Wu",
+    "venue": "Research Square",
+    "url": "https://doi.org/10.21203/rs.3.rs-11978064/v1",
+    "scholarId": "Vqf7dwEAAAAJ:ufrVoPGSRksC",
+    "citations": 0,
+    "citationAsOf": "2026-12"
+  },
+  {
+    "year": "2026",
+    "type": "PREPRINT",
+    "title": "Latent dynamics for reconstructing fine-scale PDE trajectories from coarse observations",
+    "titleZh": "从粗粒度观测重建精细尺度偏微分方程轨迹的潜在动力学方法",
+    "authors": "Chenhao Si, Zishan Qian, Shing-Tung Yau, Rongling Wu, Ming Yan",
+    "venue": "arXiv:2610.33722",
+    "url": "https://arxiv.org/abs/2610.33722",
+    "code": "https://github.com/S-Chenhao/SLD",
+    "scholarId": "Vqf7dwEAAAAJ:eQOLeE2rZwMC",
+    "citations": 0,
+    "citationAsOf": "2026-12"
+  },
+  {
+    "year": "2026",
+    "type": "PREPRINT",
+    "title": "RD-JEPA: Predictive latent pretraining for few-trajectory transfer across reaction–diffusion equations",
+    "titleZh": "RD-JEPA：通过潜空间预测预训练实现反应扩散方程间的少轨迹迁移",
+    "authors": "Chenhao Si, Ming Yan",
+    "venue": "arXiv:2609.29403",
+    "url": "https://arxiv.org/abs/2609.29403",
+    "code": "https://github.com/S-Chenhao/RD-JEPA",
+    "scholarId": "Vqf7dwEAAAAJ:W7OEmFMy1HYC",
+    "citations": 1,
+    "citationAsOf": "2026-12"
+  },
+  {
     "year": "2026",
     "type": "JOURNAL",
     "title": "Convolution-weighting method for the physics-informed neural network: A primal-dual optimization perspective",
     "titleZh": "卷积加权物理信息神经网络：原始—对偶优化视角",
     "authors": "Chenhao Si, Ming Yan",
     "venue": "Journal of Computational Physics 555, 114773",
-    "citations": 11,
+    "citations": 18,
     "url": "https://doi.org/10.1016/j.jcp.2026.114773",
-    "citationAsOf": "2026-09"
+    "citationAsOf": "2026-12",
+    "scholarId": "Vqf7dwEAAAAJ:2osOgNQ5qMEC"
   },
   {
     "year": "2026",
@@ -17,10 +69,11 @@
     "titleZh": "复数物理信息神经网络",
     "authors": "Chenhao Si, Ming Yan, Xin Li, Zhihong Xia",
     "venue": "Journal of Computational Physics 553, 114713",
-    "citations": 12,
+    "citations": 21,
     "url": "https://doi.org/10.1016/j.jcp.2026.114713",
     "code": "https://github.com/S-Chenhao/compleX-PINN",
-    "citationAsOf": "2026-09"
+    "citationAsOf": "2026-12",
+    "scholarId": "Vqf7dwEAAAAJ:d1gkVwhDpl0C"
   },
   {
     "year": "2026",
@@ -29,9 +82,10 @@
     "titleZh": "从非凸自协调正则化到 PINN 的可扩展拟牛顿训练",
     "authors": "Chenhao Si, Kang An, Shiqian Ma, Ming Yan",
     "venue": "arXiv:2608.04206",
-    "citations": 1,
+    "citations": 3,
     "url": "https://arxiv.org/abs/2608.04206",
-    "citationAsOf": "2026-09"
+    "citationAsOf": "2026-12",
+    "scholarId": "Vqf7dwEAAAAJ:Y0pCki6q_DkC"
   },
   {
     "year": "2026",
@@ -40,9 +94,10 @@
     "titleZh": "用于训练物理信息神经网络的轻量级几何自适应",
     "authors": "Kang An, Chenhao Si, Shiqian Ma, Ming Yan",
     "venue": "arXiv:2604.15392",
-    "citations": 1,
+    "citations": 7,
     "url": "https://arxiv.org/abs/2604.15392",
-    "citationAsOf": "2026-09"
+    "citationAsOf": "2026-12",
+    "scholarId": "Vqf7dwEAAAAJ:Tyk-4Ss8FVUC"
   },
   {
     "year": "2025",
@@ -51,9 +106,10 @@
     "titleZh": "基于区域分解的初始化增强型物理信息神经网络（IDPINN）",
     "authors": "Chenhao Si, Ming Yan",
     "venue": "Journal of Computational Physics 530, 113914",
-    "citations": 30,
+    "citations": 38,
     "url": "https://doi.org/10.1016/j.jcp.2025.113914",
-    "citationAsOf": "2026-09"
+    "citationAsOf": "2026-12",
+    "scholarId": "Vqf7dwEAAAAJ:u5HHmVD_uO8C"
   },
   {
     "year": "2025",
@@ -62,9 +118,10 @@
     "titleZh": "APOD：面向物理约束采样的自适应 PDE—观测扩散",
     "authors": "Ruichen Xu, Haochun Wang, Georgios Kementzidis, Chenhao Si, Yuefan Deng",
     "venue": "ICML Workshop on Assessing World Models",
-    "citations": 3,
+    "citations": 4,
     "url": "https://openreview.net/forum?id=Z1J7LJGDxH",
-    "citationAsOf": "2026-09"
+    "citationAsOf": "2026-12",
+    "scholarId": "Vqf7dwEAAAAJ:qjMakFHDy7sC"
   },
   {
     "year": "2025",
@@ -73,8 +130,9 @@
     "titleZh": "AutoBalance：物理信息神经网络训练的自动平衡框架",
     "authors": "Kang An, Chenhao Si, Ming Yan, Shiqian Ma",
     "venue": "arXiv:2510.06684",
-    "citations": 1,
+    "citations": 2,
     "url": "https://arxiv.org/abs/2510.06684",
-    "citationAsOf": "2026-09"
+    "citationAsOf": "2026-12",
+    "scholarId": "Vqf7dwEAAAAJ:IjCSPb-OGe4C"
   }
 ]
