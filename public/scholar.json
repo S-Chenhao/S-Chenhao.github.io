@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
   "scholarId": "Vqf7dwEAAAAJ",
-  "updatedAt": "2026-12-27T08:33:27Z",
+  "source": "serpapi",
+  "updatedAt": "2026-12-27T08:36:43Z",
   "totalCitations": 94,
   "hIndex": 4,
   "publications": [
@@ -64,24 +65,23 @@
     {
       "scholarId": "Vqf7dwEAAAAJ:ufrVoPGSRksC",
       "title": "Physics-informed reconstruction of glutamate reporter signals across imaging gaps in wounded Arabidopsis leaves",
-      "citations": 0,
+      "citations": null,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Vqf7dwEAAAAJ&citation_for_view=Vqf7dwEAAAAJ%3AufrVoPGSRksC",
       "year": 2026
     },
     {
       "scholarId": "Vqf7dwEAAAAJ:eQOLeE2rZwMC",
       "title": "Latent dynamics for reconstructing fine-scale PDE trajectories from coarse observations",
-      "citations": 0,
+      "citations": null,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Vqf7dwEAAAAJ&citation_for_view=Vqf7dwEAAAAJ%3AeQOLeE2rZwMC",
       "year": 2026
     },
     {
       "scholarId": "Vqf7dwEAAAAJ:YsMSGLbcyi4C",
       "title": "Green-Routed Neural Operators: Physics Determines Where the Network Reads",
-      "citations": 0,
+      "citations": null,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Vqf7dwEAAAAJ&citation_for_view=Vqf7dwEAAAAJ%3AYsMSGLbcyi4C",
       "year": 2026
     }
-  ],
-  "source": "google-scholar"
+  ]
 }
