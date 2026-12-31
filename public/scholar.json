@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "scholarId": "Vqf7dwEAAAAJ",
   "source": "serpapi",
-  "updatedAt": "2026-12-30T06:49:09Z",
-  "totalCitations": 94,
+  "updatedAt": "2026-12-31T06:48:45Z",
+  "totalCitations": 95,
   "hIndex": 4,
   "publications": [
     {
       "scholarId": "Vqf7dwEAAAAJ:u5HHmVD_uO8C",
       "title": "Initialization-enhanced physics-informed neural network with domain decomposition (IDPINN)",
-      "citations": 38,
+      "citations": 39,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Vqf7dwEAAAAJ&citation_for_view=Vqf7dwEAAAAJ%3Au5HHmVD_uO8C",
       "year": 2025
     },
